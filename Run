@@ -1,7 +1,0 @@
-#!/bin/bash
-
-set -e
-
-qemu-system-x86_64 -drive format=raw,file=AneoEngine.ISO &
-echo "[!] AneoEngine is now running"
-
